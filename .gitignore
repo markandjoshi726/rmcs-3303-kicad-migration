@@ -1,0 +1,7 @@
+*.kicad_prl
+*-backups/
+*.kicad_sch-bak
+fp-info-cache
+~*.lck
+*-local.txt
+*-local.pdf
